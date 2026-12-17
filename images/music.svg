@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5fb0"/><stop offset="1" stop-color="#3ec6ff"/></linearGradient></defs>
+<rect width="360" height="240" rx="16" fill="url(#g)"/>
+<circle cx="300" cy="50" r="60" fill="#ffffff" opacity="0.12"/>
+<circle cx="50" cy="200" r="80" fill="#ffffff" opacity="0.10"/>
+<g fill="#ffffff" opacity="0.95">
+<ellipse cx="140" cy="150" rx="26" ry="19" transform="rotate(-20 140 150)"/>
+<ellipse cx="228" cy="135" rx="26" ry="19" transform="rotate(-20 228 135)"/>
+<rect x="160" y="52" width="9" height="95"/><rect x="248" y="37" width="9" height="95"/>
+<path d="M160 52 L257 37 L257 62 L160 77 Z"/>
+</g>
+<text x="180" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">MUSIC</text>
+</svg>
